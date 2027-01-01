@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+data/
+*.pt
+*.pth
+results_task1/
+results_task2/

@@ -1,0 +1,2 @@
+,train_char,train_seq,test_char,test_seq
+Img2Text train 50%,0.9613333333333334,0.887,0.7785,0.4669
